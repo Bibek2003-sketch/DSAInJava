@@ -1,4 +1,4 @@
-package Lec1;
+package Lec3;
 
 import java.util.Scanner;
 public class ArithmeticProgression {

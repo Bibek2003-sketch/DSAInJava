@@ -17,6 +17,7 @@ public class rightAngledPatternwithSpace {
             }
             System.out.println();
         }
+        sc.close();
     }
     
 }

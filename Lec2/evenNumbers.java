@@ -1,4 +1,4 @@
-package Lec1;
+package Lec2;
 
 public class evenNumbers {
     public static void main(String[] args) {

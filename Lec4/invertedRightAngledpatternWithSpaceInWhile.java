@@ -16,7 +16,7 @@ public class invertedRightAngledpatternWithSpaceInWhile {
                 while(k <= i){
                     System.out.print("* ");
                 }
-                System.out.println("  ");
+                System.out.println(" ");
                 j++;
             }
             i++;

@@ -1,4 +1,4 @@
-package Lec1;
+package Lec2;
 import java.util.*;
 public class reverse {
     public static void main(String[] args) {

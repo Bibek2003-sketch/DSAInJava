@@ -1,4 +1,4 @@
-package Lec1;
+package Lec2;
 import java.util.Scanner;
 public class tableOfn {
     public static void main(String[] args) {

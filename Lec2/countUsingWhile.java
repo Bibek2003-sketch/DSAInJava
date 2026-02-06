@@ -1,4 +1,4 @@
-package Lec1;
+package Lec2;
 
 public class countUsingWhile {
     public static void main(String[] args) {

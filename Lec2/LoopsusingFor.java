@@ -1,4 +1,4 @@
-package Lec1;
+package Lec2;
 public class LoopsusingFor {
     public static void main(String[] args) {
         int n = 1000;
